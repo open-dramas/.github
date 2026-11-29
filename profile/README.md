@@ -1,4 +1,4 @@
-# .github
+
 # Open DRAMAS
 
 **Delft Radar Mission Analysis and Simulation**
